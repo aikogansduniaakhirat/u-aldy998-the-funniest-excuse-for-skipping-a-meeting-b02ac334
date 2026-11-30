@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "name": "u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334",
+  "version": "1.0.0",
+  "description": "One-line excuse for skipping a meeting, for make.fun",
+  "license": "MIT",
+  "scripts": {
+    "entry": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
